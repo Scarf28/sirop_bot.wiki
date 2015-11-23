@@ -1,0 +1,2 @@
+Fonctionnalités à ajouter : 
+- En regardant cette vidéo (https://youtu.be/IZGmy-UCa2o), je pense qu'il serait intéressant, qu'en plus des missiles (longue portée), le robot ait une arme locale (très courte portée) qu'il peut déployer devant ou autour de lui. Donc je verrai bien une fonction `donnerUnCoupDeScieCirculaire(angle)` qui permettrait d'infliger du dégât (il y aurait un coup de scie dans une direction, avec des points de vie enlevés si contact avec un autre robot; évidemment, donner un coup de scie dans un mur endommage le mur...)
